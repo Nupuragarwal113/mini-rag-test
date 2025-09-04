@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini RAG</title>
+</head>
+<body>
+  <h2>📘 Mini RAG Demo</h2>
+
+  <h3>Insert Document</h3>
+  <textarea id="doc" rows="3" cols="40"></textarea><br>
+  <input id="source" placeholder="Source"><br>
+  <button onclick="insertDoc()">Insert</button>
+  <p id="insertResult"></p>
+
+  <h3>Ask a Question</h3>
+  <input id="query" size="40"><br>
+  <button onclick="askQuery()">Ask</button>
+  <p><b>Answer:</b> <span id="answer"></span></p>
+  <p><b>Sources:</b> <span id="sources"></span></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
